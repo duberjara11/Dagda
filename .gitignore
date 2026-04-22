@@ -1,0 +1,26 @@
+# Variables de entorno — NUNCA subir
+.env
+**/.env
+
+# Configuración local de Spring Boot
+**/application-local.properties
+
+# Dependencias
+**/node_modules/
+**/.mvn/
+**/target/
+
+# Build outputs
+**/dist/
+**/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
